@@ -1,7 +1,4 @@
 # Guía de comandos y ejercicios Linux
-
-> Realiza estas prácticas en una máquina virtual o ambiente de laboratorio. Ten cuidado con los comandos de eliminación y verifica la ruta actual antes de ejecutarlos.
-
 ## 1. Ubicación y navegación
 | Comando | Función |
 |---|---|
@@ -39,18 +36,3 @@ sudo usermod -aG grupo_practica alumno_lab
 ls -l
 chmod 640 notas.txt
 ```
-No ejecutes cambios de cuentas o permisos en un equipo de producción sin autorización.
-
-## 5. Ejercicios
-1. Crea un directorio llamado `laboratorio`.
-2. Dentro crea `registro.txt` y escribe tres líneas de notas.
-3. Copia el archivo como `registro_copia.txt`.
-4. Muestra los permisos con `ls -l`.
-5. Cambia los permisos del original a `640` y explica el significado.
-6. Ejecuta `df -h` y `free -h`; anota qué información presenta cada comando.
-
-## Registro de resultados
-- Fecha de práctica: [Completar]
-- Distribución y versión: [Completar]
-- Dificultades: [Completar]
-- Conclusiones: [Completar]
